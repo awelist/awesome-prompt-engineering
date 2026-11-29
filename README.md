@@ -52,6 +52,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[Promptfoo](https://promptfoo.dev/)** – Tool for testing, evaluating, and benchmarking prompts.
 - **[Chainlit](https://www.chainlit.io/)** – Open-source framework for developing LLM-powered apps with prompt visibility.
 - **[flompt](https://github.com/Nyrok/flompt)** – Open source visual prompt builder that decomposes prompts into semantic blocks and compiles them into structured formats.
+- **[ShotRig Cinema IR](https://github.com/geegl/shotrig-cinema-ir)** – Open-source Draft 2020-12 JSON Schema and CLI compiler translating structured 8-dimension video deconstructions into syntax-native prompts across 12 AI video models.
 
 ## Research & Papers
 
