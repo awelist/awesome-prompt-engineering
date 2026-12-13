@@ -52,6 +52,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[Promptfoo](https://promptfoo.dev/)** – Tool for testing, evaluating, and benchmarking prompts.
 - **[Chainlit](https://www.chainlit.io/)** – Open-source framework for developing LLM-powered apps with prompt visibility.
 - **[flompt](https://github.com/Nyrok/flompt)** – Open source visual prompt builder that decomposes prompts into semantic blocks and compiles them into structured formats.
+- **[VideoPrompt](https://videoprompts.tools/)** – Free browser-based AI video prompt builder: turn a reference video, image, or text idea into platform-ready prompts for Sora, Runway, Kling and 20+ video models. A local Qwen2.5 model runs fully in the browser — no uploads, no account.
 
 ## Research & Papers
 
