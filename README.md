@@ -52,6 +52,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[Promptfoo](https://promptfoo.dev/)** – Tool for testing, evaluating, and benchmarking prompts.
 - **[Chainlit](https://www.chainlit.io/)** – Open-source framework for developing LLM-powered apps with prompt visibility.
 - **[flompt](https://github.com/Nyrok/flompt)** – Open source visual prompt builder that decomposes prompts into semantic blocks and compiles them into structured formats.
+- **[Improviser](https://tahamaknoo.github.io/improviser/)** – Open-source web page that rewrites a messy, plain-language request as a structured prompt for any AI assistant, running entirely in the browser.
 
 ## Research & Papers
 
