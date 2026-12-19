@@ -48,6 +48,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 ## Prompt Engineering Tools
 
 - **[LangChain](https://www.langchain.com/)** – Framework for developing applications using LLMs with advanced prompt orchestration.
+- **[PasteCut](https://github.com/mglgulyash/pastecut)** – Shrink prompts, hide secrets, save AI credits. Local, open source.
 - **[PromptLayer](https://www.promptlayer.com/)** – Prompt management and version control for LLM prompts.
 - **[Promptfoo](https://promptfoo.dev/)** – Tool for testing, evaluating, and benchmarking prompts.
 - **[Chainlit](https://www.chainlit.io/)** – Open-source framework for developing LLM-powered apps with prompt visibility.
