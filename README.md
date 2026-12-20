@@ -70,6 +70,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[AgentGPT](https://agentgpt.reworkd.ai/)** – Autonomous AI agents with prompt-driven tasks.
 - **[Auto-GPT](https://github.com/Torantulino/Auto-GPT)** – Experimental AI agent using GPT and prompt chains.
 - **[ChatGPT Plugins](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)** – Extend LLM functionality through plugin-based prompting.
+- **[ReMynd](https://remyndai.com)** – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Related Awesome Lists
 
