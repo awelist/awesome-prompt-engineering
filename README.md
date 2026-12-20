@@ -44,6 +44,8 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[PromptBase](https://promptbase.com/)** – Marketplace to buy and sell AI prompts.
 - **[FlowGPT](https://flowgpt.com/)** – Community-curated prompt sharing and discovery platform.
 - **[PromptHero](https://prompthero.com/)** – Prompt library focused on generative art and image models.
+- **[Awesome HappyWan Prompts](https://github.com/genspark-ai/awesome-happywan-prompts)** – Video prompts for Alibaba's HappyWan model, each shown next to the finished clip and credited to its author.
+- **[Awesome GPT-6.3 Astra Prompts](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts)** – Prompts that made GPT-6.3 Astra build games, 3D scenes and animations in code, each with a live result.
 
 ## Prompt Engineering Tools
 
