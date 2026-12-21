@@ -44,6 +44,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[PromptBase](https://promptbase.com/)** – Marketplace to buy and sell AI prompts.
 - **[FlowGPT](https://flowgpt.com/)** – Community-curated prompt sharing and discovery platform.
 - **[PromptHero](https://prompthero.com/)** – Prompt library focused on generative art and image models.
+- **[Voice Agent Prompts](https://github.com/amitbhakt/voice-agent-prompts)** – Open-source library of 237 voice AI agent prompt blueprints across 20 industries and 7 languages, with structured exports for Dograh, Vapi, Retell AI, LiveKit Agents, Pipecat, and plain text.
 
 ## Prompt Engineering Tools
 
