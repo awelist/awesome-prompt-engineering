@@ -53,6 +53,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[Chainlit](https://www.chainlit.io/)** – Open-source framework for developing LLM-powered apps with prompt visibility.
 - **[flompt](https://github.com/Nyrok/flompt)** – Open source visual prompt builder that decomposes prompts into semantic blocks and compiles them into structured formats.
 
+- **[ShardEval](https://github.com/aniketatgithub/shardeval)** – Shards eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.
 ## Research & Papers
 
 - **["Language Models are Few-Shot Learners" (GPT-3)](https://arxiv.org/abs/2005.14165)** – Seminal paper introducing GPT-3 and few-shot prompting.
